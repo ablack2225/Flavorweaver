@@ -1,5 +1,48 @@
 window.FLAVORWEAVER_WORLD_RECIPES = [
   {
+    "title": "Chana Masala with Garlic Spinach & Cardamom Basmati",
+    "path": "recipes/indian/chana-masala-with-garlic-spinach-and-cardamom-basmati.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "chickpeas",
+      "sweet onion",
+      "garlic",
+      "ginger",
+      "serrano",
+      "tomato paste",
+      "crushed tomatoes",
+      "coriander",
+      "cumin",
+      "paprika",
+      "turmeric",
+      "cayenne",
+      "garam masala",
+      "kasuri methi",
+      "lemon juice",
+      "cilantro",
+      "spinach",
+      "basmati rice",
+      "cardamom",
+      "red onion",
+      "olive oil"
+    ],
+    "tags": [
+      "Indian Inspired",
+      "chana masala",
+      "vegetarian",
+      "chickpeas",
+      "spinach",
+      "basmati",
+      "complete plate",
+      "featured meal",
+      "Flavorweaver Test Recipe",
+      "html page"
+    ],
+    "collection": "House Recipes",
+    "culture": "Indian Inspired"
+  },
+  {
     "title": "Golden Jeera Basmati",
     "path": "recipes/indian/golden-jeera-basmati.html",
     "collection": "House Recipes",

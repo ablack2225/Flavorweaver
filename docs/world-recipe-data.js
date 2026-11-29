@@ -1,5 +1,47 @@
 window.FLAVORWEAVER_WORLD_RECIPES = [
   {
+    "title": "Guajillo-Ancho Citrus Chicken Plate",
+    "path": "recipes/mexican/guajillo-ancho-citrus-chicken-plate.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "chicken breast",
+      "guajillo chiles",
+      "ancho chiles",
+      "chile de árbol",
+      "sweet onion",
+      "garlic",
+      "orange juice",
+      "lime juice",
+      "apple cider vinegar",
+      "cumin",
+      "coriander",
+      "thyme",
+      "smoked paprika",
+      "cloves",
+      "olive oil",
+      "asparagus",
+      "serrano",
+      "cilantro",
+      "basmati rice",
+      "sweet corn",
+      "green onion"
+    ],
+    "tags": [
+      "Mexican Inspired",
+      "guajillo",
+      "ancho",
+      "citrus chicken",
+      "asparagus",
+      "complete plate",
+      "featured meal",
+      "Flavorweaver Test Recipe",
+      "html page"
+    ],
+    "collection": "House Recipes",
+    "culture": "Mexican Inspired"
+  },
+  {
     "title": "Chana Masala with Garlic Spinach & Cardamom Basmati",
     "path": "recipes/indian/chana-masala-with-garlic-spinach-and-cardamom-basmati.html",
     "category": "Featured Meal",

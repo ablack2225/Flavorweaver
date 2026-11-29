@@ -12,7 +12,20 @@
 - Olive oil (grade not specified)
 - Chicken broth
 
-Quantities and other cooking liquids are unconfirmed. Prefer measured olive oil for new world-cuisine recipes; peanut oil can be used as appropriate. Check broth sodium. Older usual-stock lists below are reference only.
+- Grass-fed ghee
+- Black truffle oil
+- Sesame oil
+- Apple cider vinegar
+- Rice vinegar
+- Distilled white vinegar
+- Worcestershire sauce
+- Liquid smoke
+- Hoisin sauce
+- Teriyaki marinade and sauce
+- Shaoxing rice cooking wine (heard as "Shao"; exact label not confirmed)
+- Beef bouillon
+
+Quantities and other cooking liquids are unconfirmed. Use ghee occasionally, measure oils, and account for sodium in sauces and cooking wine. Prefer measured olive oil for new world-cuisine recipes; peanut oil can be used as appropriate. Check broth sodium. Older usual-stock lists below are reference only.
 
 ---
 

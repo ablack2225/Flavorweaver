@@ -23,7 +23,7 @@ Important standing rules:
 
 - Follow the root README's Mediterranean Nutrition, Global Flavor standard for new world-cuisine recipes: measured unsaturated oils, limited butter and heavy dairy, poultry/plant proteins and suitable seafood prioritized over red and processed meats.
 - Historical house preferences (including brisket and butter) do not override the current nutritional direction or confirm current stock.
-- Confirmed Charleston inventory dated November 29, 2026 supersedes older availability and restock notes. Quantities are uncounted unless specified. The spice collection is broadly stocked per Amy; individual spices and other sauces have not been re-inventoried.
+- Confirmed Charleston inventory dated November 29, 2026 supersedes older availability and restock notes. Quantities are uncounted unless specified. The spice collection and sauces have been reviewed in two pantry batches; use the dated confirmed lists rather than assuming all historical items are available. Unlisted items and exact quantities remain unconfirmed.
 - Basmati rice is the house rice.
 - Active dry yeast is the house yeast and should be bloomed before use.
 - Amy generally prefers building seasoning profiles from individual spices rather than premade blends.

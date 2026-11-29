@@ -6,6 +6,18 @@
 
 ---
 
+# Confirmed Charleston dried chiles — November 29, 2026
+
+Amy confirmed ample stock of:
+
+- Dried chiles de árbol
+- Dried ancho chiles
+- Dried guajillo chiles
+
+Exact quantities not counted. The broader spice pantry remains well stocked, but individual items below have not all been reconfirmed.
+
+---
+
 # Seasoning Philosophy
 
 Amy generally prefers building seasoning profiles from individual spices rather than relying on premade blends.

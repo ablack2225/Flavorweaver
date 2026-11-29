@@ -6,6 +6,26 @@
 
 ---
 
+# Confirmed Charleston fresh produce — November 29, 2026
+
+- Cilantro
+- Green onions
+- Clementine oranges
+- Squash (variety unspecified)
+- Zucchini
+- Serrano peppers
+- Jalapeños
+- Fresh ginger
+- Carrots
+- Thai peppers
+- Asparagus
+- Spinach
+- Brussels sprouts (on hand for Sunday; fresh/frozen status not confirmed)
+
+Quantities not counted. Potatoes are planned for Sunday but stock has not been explicitly counted. Historical produce preferences below are not confirmation of current stock. Confirm any unlisted items before relying on them.
+
+---
+
 # Produce Philosophy
 
 The Amy & Don Kitchen uses fresh produce for:

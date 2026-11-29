@@ -26,6 +26,11 @@
 - Fresh russet potatoes
 - Fresh garlic
 - Shallots
+- Basil (refrigerated; form unspecified)
+- Minced ginger (refrigerated)
+- Minced garlic (large container, refrigerated)
+
+Fresh mint and fresh thyme are out of usable stock; discard the old supply and restock later. Dried thyme remains confirmed separately in the spice inventory.
 
 Quantities not counted. Historical produce preferences below are not confirmation of current stock. Confirm any unlisted items before relying on them.
 

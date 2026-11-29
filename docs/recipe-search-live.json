@@ -1,5 +1,46 @@
 [
   {
+    "title": "Berbere Chicken with Misir Wat and Gomen",
+    "path": "recipes/ethiopian/berbere-chicken-with-misir-wat-and-gomen.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "chicken thighs",
+      "eggs",
+      "berbere",
+      "red lentils",
+      "collard greens",
+      "sweet onion",
+      "carrot",
+      "garlic",
+      "ginger",
+      "tomato paste",
+      "olive oil",
+      "salted butter",
+      "chicken broth",
+      "cumin",
+      "cardamom",
+      "nutmeg",
+      "jalapeño",
+      "lemon juice"
+    ],
+    "tags": [
+      "Ethiopian Inspired",
+      "berbere",
+      "chicken",
+      "Doro Wat",
+      "Misir Wat",
+      "gomen",
+      "collard greens",
+      "complete plate",
+      "featured meal",
+      "Flavorweaver Test Recipe",
+      "html page"
+    ],
+    "sourcePath": "recipes/ethiopian/featured-meals/berbere-chicken-with-misir-wat-and-gomen.md",
+    "cuisine": "Ethiopian Inspired"
+  },
+  {
     "title": "Ginger-Lime Chicken with Colorful Vegetables and Spicy Peanut Sauce",
     "path": "recipes/thai/ginger-lime-chicken-with-colorful-vegetables-and-spicy-peanut-sauce.html",
     "category": "Featured Meal",

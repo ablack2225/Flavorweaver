@@ -9,11 +9,12 @@ _Last updated: 2026-11-29 — Charleston_
 - Sour cream
 - Pecorino
 - Pepper jack
-- Parmesan
+- Parmesan (including grated Parmesan)
 - Mozzarella
 - Mexican-style cheese blend
 - Cream cheese
 - Orange juice
+- Pineapple juice (also used for cooking; see condiment inventory)
 
 Quantities and fat percentages not confirmed. Use existing dairy selectively, with measured portions and attention to saturated fat and sodium under the world-cuisine standard. Half-and-half is an occasional substitute for heavy cream. Prefer whole fruit to juice for routine fruit servings.
 

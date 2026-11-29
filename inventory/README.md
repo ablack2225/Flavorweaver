@@ -21,15 +21,14 @@ Chef Echo should use these files when designing recipes, substitutions, grocery 
 
 Important standing rules:
 
-- Unsalted butter is the house default.
-- Butter is acceptable for Amy.
-- Heavy dairy is caution and should be minimized, optional, or Don-specific when practical.
-- Fresh-ground brisket is the house default ground beef.
+- Follow the root README's Mediterranean Nutrition, Global Flavor standard for new world-cuisine recipes: measured unsaturated oils, limited butter and heavy dairy, poultry/plant proteins and suitable seafood prioritized over red and processed meats.
+- Historical house preferences (including brisket and butter) do not override the current nutritional direction or confirm current stock.
+- Confirmed Charleston inventory dated November 29, 2026 supersedes older availability and restock notes. Quantities are uncounted unless specified. The spice collection is broadly stocked per Amy; individual spices and other sauces have not been re-inventoried.
 - Basmati rice is the house rice.
 - Active dry yeast is the house yeast and should be bloomed before use.
 - Amy generally prefers building seasoning profiles from individual spices rather than premade blends.
 - Zatarain’s and Old Bay are known seasoning-blend exceptions.
-- Do not invent freezer contents; use the freezer file as a placeholder until Amy inventories it.
+- Use the current freezer inventory; do not invent stock or assume historical items are available.
 
 ## Current Inventory Files
 

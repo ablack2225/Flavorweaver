@@ -1,5 +1,40 @@
 window.FLAVORWEAVER_WORLD_RECIPES = [
   {
+    "title": "Spanish Garlic & Paprika Shrimp with Roasted Vegetables",
+    "path": "recipes/spanish/spanish-garlic-paprika-shrimp-with-roasted-vegetables.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "shrimp",
+      "garlic",
+      "smoked paprika",
+      "dry sherry",
+      "olive oil",
+      "crushed red pepper",
+      "carrots",
+      "zucchini",
+      "red onion",
+      "lemon zest",
+      "lemon juice",
+      "cilantro"
+    ],
+    "tags": [
+      "Spanish Inspired",
+      "gambas al ajillo",
+      "shrimp",
+      "smoked paprika",
+      "garlic",
+      "dry sherry",
+      "roasted vegetables",
+      "complete plate",
+      "featured meal",
+      "Flavorweaver Test Recipe",
+      "html page"
+    ],
+    "collection": "House Recipes",
+    "culture": "Spanish Inspired"
+  },
+  {
     "title": "Berbere Chicken with Misir Wat and Gomen",
     "path": "recipes/ethiopian/berbere-chicken-with-misir-wat-and-gomen.html",
     "category": "Featured Meal",

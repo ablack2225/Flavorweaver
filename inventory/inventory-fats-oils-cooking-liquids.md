@@ -24,6 +24,13 @@
 - Teriyaki marinade and sauce
 - Shaoxing rice cooking wine (heard as "Shao"; exact label not confirmed)
 - Beef bouillon
+- Soy sauce (type unspecified)
+- Dark sweet soy sauce
+- Oyster sauce
+- Red Boat fish sauce
+- Lemon juice
+- Lime juice
+- Pineapple juice
 
 Quantities and other cooking liquids are unconfirmed. Use ghee occasionally, measure oils, and account for sodium in sauces and cooking wine. Prefer measured olive oil for new world-cuisine recipes; peanut oil can be used as appropriate. Check broth sodium. Older usual-stock lists below are reference only.
 

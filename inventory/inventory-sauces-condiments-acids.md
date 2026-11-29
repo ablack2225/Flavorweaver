@@ -6,6 +6,19 @@
 
 ---
 
+# Confirmed Charleston pantry — November 29, 2026
+
+- Enchilada sauces
+- Diced green chiles
+- Chipotles in adobo
+- Mole
+- Sun-dried tomatoes (packaging unspecified)
+- Tomato sauce and paste; crushed tomatoes; assorted Ro-Tel
+
+Other sauce and condiment varieties have not been individually reconfirmed. Historical lists below are useful for planning but verify stock when needed; account for sodium and added sugar in sauces.
+
+---
+
 # Pantry Philosophy
 
 The Amy & Don Kitchen favors bold, layered flavor built from sauces, acids, aromatics, spice, and balance.
@@ -17,7 +30,7 @@ Preferred approach:
 - Avoid assuming specialty condiments are available unless listed.
 - Build house versions when practical.
 - Season rice vinegar, sauces, and dressings manually when better control is needed.
-- Use unsalted butter and salt separately for better salt control.
+- Prefer measured unsaturated oils; use unsalted butter only occasionally when needed for the dish.
 
 ---
 

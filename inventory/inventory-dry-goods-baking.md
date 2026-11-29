@@ -12,9 +12,10 @@
 - Couscous; stuffing/dressing mix.
 - Assorted Asian-style noodles (specific varieties not yet itemized), egg noodles, spaghetti, fettuccine.
 - Red lentils; chickpeas (form not specified).
-- Raw cashews; dry-roasted peanuts.
+- Raw cashews; dry-roasted peanuts. Peanut butter.
 - Raisins, dates, dried cranberries (Craisins), coconut flakes.
 - Bread flour, all-purpose flour, masa harina (Maseca), brown sugar, white sugar, yeast, baking powder, baking soda, cornstarch.
+- Maple syrup and honey.
 
 Use existing grains in measured portions, and prioritize legumes and vegetables in world-cuisine meals. Quantities other than rice are uncounted. Current confirmed stock takes precedence over all older availability and restock notes below, especially couscous, red lentils, chickpeas and peanuts. Historical peanut preference is not changed merely by the presence of peanuts.
 

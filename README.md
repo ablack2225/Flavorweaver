@@ -165,7 +165,7 @@ Design new recipes and complete plates around these principles:
 
 Evaluate nutrition at the level of the complete plate, including sauces, sides, garnishes, and serving sizes. These principles guide culinary development; they are not a medical treatment plan or a promise of health outcomes.
 
-This standard applies prospectively to new world-cuisine development and deliberately chosen adaptations. Existing canon recipes and family heritage originals remain preserved unless a separate revision or adaptation is agreed upon. The 9.5+ flavor target remains unchanged.
+This standard applies only to new Amy + Echo world-cuisine recipes and deliberately agreed adaptations of world-cuisine recipes. Existing world-cuisine canon remains unchanged unless a separate revision is agreed upon. Inherited family recipes are a heritage archive and must remain exactly as preserved; they are never revised, nutritionally reformulated, or subjected to this standard. The 9.5+ flavor target remains unchanged.
 
 ## Required Recipe Development Workflow
 

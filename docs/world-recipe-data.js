@@ -1,5 +1,48 @@
 window.FLAVORWEAVER_WORLD_RECIPES = [
   {
+    "title": "Guajillo-Ancho Citrus Chicken with Charred Asparagus",
+    "path": "recipes/mexican/guajillo-ancho-citrus-chicken-with-charred-asparagus.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "chicken breast",
+      "guajillo chile",
+      "ancho chile",
+      "árbol chile",
+      "onion",
+      "garlic",
+      "orange juice",
+      "lime juice",
+      "tomato paste",
+      "cumin",
+      "coriander",
+      "oregano",
+      "black pepper",
+      "olive oil",
+      "asparagus",
+      "cilantro",
+      "serrano",
+      "basmati rice",
+      "corn",
+      "smoked paprika"
+    ],
+    "tags": [
+      "Mexican Inspired",
+      "chicken",
+      "guajillo",
+      "ancho",
+      "asparagus",
+      "basmati",
+      "corn",
+      "complete plate",
+      "featured meal",
+      "Flavorweaver Test Recipe",
+      "html page"
+    ],
+    "collection": "House Recipes",
+    "culture": "Mexican Inspired"
+  },
+  {
     "title": "Guajillo-Ancho Citrus Chicken Plate",
     "path": "recipes/mexican/guajillo-ancho-citrus-chicken-plate.html",
     "category": "Featured Meal",

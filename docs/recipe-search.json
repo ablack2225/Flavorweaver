@@ -1,5 +1,48 @@
 [
   {
+    "title": "Chana Masala with Garlic Spinach & Cardamom Basmati",
+    "path": "recipes/indian/chana-masala-with-garlic-spinach-and-cardamom-basmati.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "chickpeas",
+      "sweet onion",
+      "garlic",
+      "ginger",
+      "serrano",
+      "tomato paste",
+      "crushed tomatoes",
+      "coriander",
+      "cumin",
+      "paprika",
+      "turmeric",
+      "cayenne",
+      "garam masala",
+      "kasuri methi",
+      "lemon juice",
+      "cilantro",
+      "spinach",
+      "basmati rice",
+      "cardamom",
+      "red onion",
+      "olive oil"
+    ],
+    "tags": [
+      "Indian Inspired",
+      "chana masala",
+      "vegetarian",
+      "chickpeas",
+      "spinach",
+      "basmati",
+      "complete plate",
+      "featured meal",
+      "Flavorweaver Test Recipe",
+      "html page"
+    ],
+    "sourcePath": "recipes/indian/featured-meals/chana-masala-with-garlic-spinach-and-cardamom-basmati.md",
+    "cuisine": "Indian Inspired"
+  },
+  {
     "title": "Don's Garlic-Citrus Carnitas Tacos",
     "path": "recipes/mexican/dons-garlic-citrus-carnitas-tacos.html",
     "sourcePath": "recipes/mexican/featured-meals/dons-garlic-citrus-carnitas-tacos.md",

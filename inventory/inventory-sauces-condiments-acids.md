@@ -34,6 +34,42 @@ Other sauce and condiment varieties have not been individually reconfirmed. Hist
 
 ---
 
+# Confirmed Charleston refrigerated condiments — November 29, 2026
+
+## Asian sauces and aromatics
+- Soy sauce (type unspecified)
+- Oyster sauce
+- Chili garlic sauce
+- Mae Ploy sweet chili sauce
+- Yum yum sauce
+- Red Boat fish sauce
+- Dark sweet soy sauce
+- Minced ginger
+- Culinary Tours gochujang sauce
+- Large container of minced garlic
+
+## Pickles, mustards and other condiments
+- Pickled jalapeños
+- Sweet and spicy pickles
+- Honey mustard
+- Sweet and hot mustard
+- Miracle Whip dressing
+- Stone-ground mustard
+- Ketchup
+- Olives (type unspecified)
+- Horseradish
+- Blackberry jam
+- Orange marmalade
+
+## Juices
+- Lemon juice
+- Lime juice
+- Pineapple juice
+
+Use measured portions and account for sodium, added sugar and fat in sauces. Quantities and unspecified varieties are not counted. This confirmed list supersedes earlier availability assumptions, including sweet chili sauce.
+
+---
+
 # Pantry Philosophy
 
 The Amy & Don Kitchen favors bold, layered flavor built from sauces, acids, aromatics, spice, and balance.

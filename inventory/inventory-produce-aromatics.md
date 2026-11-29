@@ -21,8 +21,13 @@
 - Asparagus
 - Spinach
 - Brussels sprouts (on hand for Sunday; fresh/frozen status not confirmed)
+- Yellow sweet onions
+- Red onions
+- Fresh russet potatoes
+- Fresh garlic
+- Shallots
 
-Quantities not counted. Potatoes are planned for Sunday but stock has not been explicitly counted. Historical produce preferences below are not confirmation of current stock. Confirm any unlisted items before relying on them.
+Quantities not counted. Historical produce preferences below are not confirmation of current stock. Confirm any unlisted items before relying on them.
 
 ---
 

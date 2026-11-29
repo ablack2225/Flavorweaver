@@ -43,7 +43,51 @@ Exact quantities not counted. The broader spice pantry remains well stocked, but
 - Sesame seed
 - Kasuri methi (dried fenugreek leaves)
 
-Additional pantry items in this batch: beef bouillon, chili sauce, Dijon mustard, Durkee crispy fried onions (cross-referenced in the applicable pantry files). Quantities not counted; further spice inventory pending.
+Additional pantry items in this batch: beef bouillon, chili sauce, Dijon mustard, Durkee crispy fried onions (cross-referenced in the applicable pantry files). Quantities not counted.
+
+---
+
+# Confirmed Charleston seasonings — pantry batch 2, November 29, 2026
+
+## Salt, pepper and everyday aromatics
+- Fine sea salt
+- Peppercorn medley with grinder
+- Mesh black pepper (mesh size unspecified)
+- Granulated garlic
+- Granulated onion powder
+- Minced onion
+- Ground white pepper
+- MSG
+
+## Chiles and seasoning blends
+- Smoked paprika
+- Regular paprika
+- Chili powder
+- Crushed red pepper
+- Chipotle chile pepper powder
+- Crushed Thai-style chile pepper
+- Ground cayenne
+- Italian seasoning
+- Zatarain's Creole seasoning
+
+## Dried herbs
+- Basil
+- Marjoram
+- Thyme
+- Bay leaves
+
+## Ground spices
+- Organic Saigon cinnamon
+- Coriander
+- Allspice
+- Cardamom
+- Cloves
+- Nutmeg
+- Cumin
+- Turmeric
+- Ginger
+
+Both November 29 pantry batches and the dried chile list constitute confirmed stock; older usual-stock lists are historical references. Exact quantities are uncounted. Additional sauces, oils and vinegars are recorded in their respective inventory files.
 
 ---
 

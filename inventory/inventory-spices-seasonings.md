@@ -18,6 +18,35 @@ Exact quantities not counted. The broader spice pantry remains well stocked, but
 
 ---
 
+# Confirmed Charleston seasonings — pantry batch 1, November 29, 2026
+
+## Blends and salt
+- Montreal steak seasoning
+- Curry powder
+- Ranch seasoning
+- Old Bay
+- Garam masala
+- Berbere
+- Chinese five-spice
+- Tajín (name heard as "Tahin"; confirm if tahini was intended)
+- Kosher salt flakes
+
+## Dried herbs, seeds and spices
+- Sage (confirmed on hand; historical taste preference remains separate)
+- Dill
+- Caraway seed
+- Fennel seed
+- Whole rosemary
+- Ground mustard
+- Whole cloves
+- Saigon cinnamon sticks
+- Sesame seed
+- Kasuri methi (dried fenugreek leaves)
+
+Additional pantry items in this batch: beef bouillon, chili sauce, Dijon mustard, Durkee crispy fried onions (cross-referenced in the applicable pantry files). Quantities not counted; further spice inventory pending.
+
+---
+
 # Seasoning Philosophy
 
 Amy generally prefers building seasoning profiles from individual spices rather than relying on premade blends.

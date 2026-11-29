@@ -1,5 +1,43 @@
 window.FLAVORWEAVER_WORLD_RECIPES = [
   {
+    "title": "Ginger-Chili Pork Loin with Garlic Green Beans and Basmati",
+    "path": "recipes/chinese/ginger-chili-pork-loin-with-garlic-green-beans-and-basmati.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "pork loin",
+      "ginger",
+      "garlic",
+      "serrano",
+      "green onions",
+      "soy sauce",
+      "oyster sauce",
+      "dark sweet soy sauce",
+      "Shaoxing wine",
+      "rice vinegar",
+      "clementine",
+      "cornstarch",
+      "white pepper",
+      "peanut oil",
+      "sesame oil",
+      "green beans",
+      "basmati rice"
+    ],
+    "tags": [
+      "Chinese Inspired",
+      "ginger-chili",
+      "pork",
+      "green beans",
+      "basmati",
+      "complete plate",
+      "featured meal",
+      "Flavorweaver Test Recipe",
+      "html page"
+    ],
+    "collection": "House Recipes",
+    "culture": "Chinese Inspired"
+  },
+  {
     "title": "Chermoula Chicken with Roasted Vegetables and Golden Couscous",
     "path": "recipes/moroccan/chermoula-chicken-with-roasted-vegetables-and-golden-couscous.html",
     "category": "Featured Meal",

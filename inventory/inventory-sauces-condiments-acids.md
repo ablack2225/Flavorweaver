@@ -9,6 +9,8 @@
 # Confirmed Charleston pantry — November 29, 2026
 
 - Enchilada sauces
+- Chili sauce (type not specified)
+- Dijon mustard
 - Diced green chiles
 - Chipotles in adobo
 - Mole

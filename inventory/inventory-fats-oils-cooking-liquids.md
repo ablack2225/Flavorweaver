@@ -6,6 +6,16 @@
 
 ---
 
+# Confirmed Charleston stock — November 29, 2026
+
+- Peanut oil
+- Olive oil (grade not specified)
+- Chicken broth
+
+Quantities and other cooking liquids are unconfirmed. Prefer measured olive oil for new world-cuisine recipes; peanut oil can be used as appropriate. Check broth sodium. Older usual-stock lists below are reference only.
+
+---
+
 # Pantry Status
 
 Amy keeps a broad inventory of fats, oils, cooking liquids, acids, and liquid flavor builders.
@@ -27,11 +37,7 @@ Usually kept:
 
 ## Butter Standard
 
-Unsalted butter is the house default.
-
-Use unsalted butter for better salt control.
-
-Butter is acceptable for Amy.
+For new world-cuisine recipes, measured unsaturated oils are the default; butter is occasional rather than the primary cooking fat. If butter is used, prefer unsalted for salt control.
 
 Do not substitute salted butter unless Amy specifically requests it.
 

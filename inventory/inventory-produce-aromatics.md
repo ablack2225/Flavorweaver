@@ -292,7 +292,17 @@ Canned pears are a useful pantry item and need restocking.
 
 # Frozen Produce
 
-Usually kept:
+## Confirmed Charleston stock — November 29, 2026
+
+- Chopped collard greens
+- Sweet corn
+- Corn on the cob
+- Mixed peas and carrots
+- Whole green beans
+
+Quantities not counted. See [freezer inventory](inventory-freezer.md) for the full current menu-planning freezer list. The historical preferences below are not confirmation of Charleston stock.
+
+Usually kept historically:
 
 - Turnip greens
 - Collard greens
@@ -305,7 +315,7 @@ Usually kept:
 - Veg-All mix
 - Spinach
 
-Usually kept but currently out:
+Previously listed as out of stock; now confirmed available:
 
 - Peas-carrots diced mix
 
@@ -362,7 +372,6 @@ Garden zucchini is especially useful for ribbons, matchsticks, sautés, bowls, a
 
 Restock when convenient:
 
-- Peas-carrots diced mix
 - Canned pears, tracked in canned fruit pantry
 
 Buy as needed:

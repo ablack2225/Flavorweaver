@@ -21,8 +21,9 @@ Freezer (quantities and exact cuts beyond those named not yet counted):
 Fresh / planned use:
 
 - One large fresh salmon fillet — planned for Seafood Sunday, November 29.
+- Eggs — confirmed refrigerated protein.
 
-Prioritize poultry, suitable seafood in moderate portions, and plant proteins when available. Use lean pork occasionally, trim visible fat, and limit processed meats under the current world-cuisine standard. Do not infer current stock from historical preferences. Other refrigerated proteins and exact quantities are pending confirmation.
+Prioritize poultry, suitable seafood in moderate portions, and plant proteins when available. Use lean pork occasionally, trim visible fat, and limit processed meats under the current world-cuisine standard. Do not infer current stock from historical preferences. Other refrigerated proteins and exact quantities have not been confirmed.
 
 ---
 

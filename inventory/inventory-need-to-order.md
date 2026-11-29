@@ -6,6 +6,10 @@ _Reviewed November 29, 2026_
 - Fresh mint
 - Fresh thyme
 
+## Planned purchase — Spanish garlic & paprika shrimp (December 6)
+- Dry sherry (dry Oloroso preferred; another dry sherry is acceptable; avoid sweet or salted cooking sherry).
+- Fresh lemons (2 for zest, juice, and finishing).
+
 ## Prior wish list — availability or need to reconfirm
 - Sichuan peppercorn
 - furikake

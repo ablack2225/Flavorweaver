@@ -17,6 +17,19 @@
 - Sun-dried tomatoes (packaging unspecified)
 - Tomato sauce and paste; crushed tomatoes; assorted Ro-Tel
 
+- Tabasco sauce
+- Sriracha
+- Worcestershire sauce
+- Frank's RedHot
+- Liquid smoke
+- Apple cider vinegar
+- Rice vinegar
+- Distilled white vinegar
+- Hoisin sauce
+- Teriyaki marinade and sauce
+- Sesame oil
+- Shaoxing rice cooking wine (heard as "Shao"; exact label not confirmed)
+
 Other sauce and condiment varieties have not been individually reconfirmed. Historical lists below are useful for planning but verify stock when needed; account for sodium and added sugar in sauces.
 
 ---

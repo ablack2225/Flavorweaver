@@ -1,12 +1,32 @@
 # Protein Inventory
 
-_Last updated: 2026-07-01_
+_Last updated: 2026-11-29_
 
 This file tracks the Amy & Don kitchen protein inventory for menu planning, freezer planning, and Flavorweaver recipe matching.
 
 ---
 
-## Current Meat / Protein Inventory
+## Confirmed Charleston Protein Inventory — 2026-11-29
+
+Freezer (quantities and exact cuts beyond those named not yet counted):
+
+- Chicken breasts
+- Chicken thighs
+- Shrimp
+- Pork loin
+- Pork chops
+- Eckrich sausage — occasional use only; not a routine menu protein
+- Other red meat — present but deliberately excluded from regular menu planning; not itemized.
+
+Fresh / planned use:
+
+- One large fresh salmon fillet — planned for Seafood Sunday, November 29.
+
+Prioritize poultry, suitable seafood in moderate portions, and plant proteins when available. Use lean pork occasionally, trim visible fat, and limit processed meats under the current world-cuisine standard. Do not infer current stock from historical preferences. Other refrigerated proteins and exact quantities are pending confirmation.
+
+---
+
+## Historical Meat / Protein Inventory — July 1, 2026 (not current Charleston stock)
 
 ### Beef
 
@@ -57,7 +77,7 @@ This file tracks the Amy & Don kitchen protein inventory for menu planning, free
 
 ---
 
-## Buying From Store / Incoming
+## Historical Buying From Store / Incoming (not confirmed current)
 
 - Pork half loin
   - Cost-effective pork purchase.
@@ -66,7 +86,7 @@ This file tracks the Amy & Don kitchen protein inventory for menu planning, free
 
 ---
 
-## Usually Kept / House Protein Standards
+## Historical House Protein Preferences (not confirmed current stock or current nutritional defaults)
 
 ### Beef
 

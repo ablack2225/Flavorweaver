@@ -6,6 +6,19 @@
 
 ---
 
+# Confirmed Charleston pantry — November 29, 2026
+
+- Crushed tomatoes; assorted Ro-Tel varieties; tomato sauce; tomato paste.
+- Tomato soup, cream of mushroom soup, cream of chicken soup.
+- Coconut milk.
+- Enchilada sauces; diced green chiles; chipotles in adobo; mole.
+- Sun-dried tomatoes (packaging not specified).
+- Chicken broth.
+
+Check sodium and saturated fat on labels when selecting these ingredients. Quantities and specific brands/varieties beyond those named are not confirmed. Older stocking and restock notes below are historical preferences, not current availability.
+
+---
+
 # Canned & Jarred Goods Philosophy
 
 The Amy & Don Kitchen keeps a strong canned and jarred pantry, but prefers fresh or frozen ingredients when quality matters.

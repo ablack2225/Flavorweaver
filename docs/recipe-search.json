@@ -1,5 +1,42 @@
 [
   {
+    "title": "Ginger-Lime Chicken with Colorful Vegetables and Spicy Peanut Sauce",
+    "path": "recipes/thai/ginger-lime-chicken-with-colorful-vegetables-and-spicy-peanut-sauce.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "chicken breast",
+      "ginger",
+      "garlic",
+      "lime juice",
+      "soy sauce",
+      "white pepper",
+      "peanut oil",
+      "carrots",
+      "zucchini",
+      "red onion",
+      "peanut butter",
+      "ginger nuoc cham",
+      "hoisin sauce",
+      "Thai chile",
+      "cilantro",
+      "roasted peanuts"
+    ],
+    "tags": [
+      "Thai Inspired",
+      "ginger-lime",
+      "chicken",
+      "vegetables",
+      "peanut sauce",
+      "complete plate",
+      "featured meal",
+      "Flavorweaver Test Recipe",
+      "html page"
+    ],
+    "sourcePath": "recipes/thai/featured-meals/ginger-lime-chicken-with-colorful-vegetables-and-spicy-peanut-sauce.md",
+    "cuisine": "Thai Inspired"
+  },
+  {
     "title": "Ginger-Chili Pork Loin with Garlic Green Beans and Basmati",
     "path": "recipes/chinese/ginger-chili-pork-loin-with-garlic-green-beans-and-basmati.html",
     "category": "Featured Meal",

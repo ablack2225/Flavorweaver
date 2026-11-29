@@ -1,5 +1,46 @@
 window.FLAVORWEAVER_WORLD_RECIPES = [
   {
+    "title": "Chermoula Chicken with Roasted Vegetables and Golden Couscous",
+    "path": "recipes/moroccan/chermoula-chicken-with-roasted-vegetables-and-golden-couscous.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "chicken breast",
+      "cilantro",
+      "parsley",
+      "garlic",
+      "cumin",
+      "coriander",
+      "paprika",
+      "ginger",
+      "cayenne",
+      "fresh lemon",
+      "olive oil",
+      "carrots",
+      "red onion",
+      "yellow squash",
+      "zucchini",
+      "couscous",
+      "chicken stock",
+      "turmeric",
+      "cinnamon"
+    ],
+    "tags": [
+      "Moroccan Inspired",
+      "chermoula",
+      "chicken",
+      "couscous",
+      "squash",
+      "zucchini",
+      "complete plate",
+      "featured meal",
+      "Flavorweaver Test Recipe",
+      "html page"
+    ],
+    "collection": "House Recipes",
+    "culture": "Moroccan Inspired"
+  },
+  {
     "title": "Guajillo-Ancho Citrus Chicken with Charred Asparagus",
     "path": "recipes/mexican/guajillo-ancho-citrus-chicken-with-charred-asparagus.html",
     "category": "Featured Meal",

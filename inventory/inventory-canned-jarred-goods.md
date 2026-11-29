@@ -14,6 +14,8 @@
 - Enchilada sauces; diced green chiles; chipotles in adobo; mole.
 - Sun-dried tomatoes (packaging not specified).
 - Chicken broth.
+- Beef bouillon (form not specified).
+- Durkee crispy fried onions.
 
 Check sodium and saturated fat on labels when selecting these ingredients. Quantities and specific brands/varieties beyond those named are not confirmed. Older stocking and restock notes below are historical preferences, not current availability.
 

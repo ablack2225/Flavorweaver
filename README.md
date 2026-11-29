@@ -143,6 +143,30 @@ If a concept cannot be made bold, memorable, and worth repeating, it should not 
 
 If a recipe has not gone through this development pass, it remains a draft/test recipe and should not be treated as canon.
 
+## Mediterranean Nutrition, Global Flavor
+
+For newly developed Amy + Echo world-cuisine recipes, Mediterranean nutritional principles and DASH-informed sodium awareness are now part of the Flavorweaver development standard, not a restriction to Mediterranean regional cuisine.
+
+> **Mediterranean nutrition. Global flavor. Vegetables as co-stars.**
+
+Our direction supports cardiovascular health, cholesterol and blood pressure management, liver health, healthy uric acid levels, and sustainable weight management without sacrificing the boldness, cultural character, or chef-level execution of Flavorweaver.
+
+Design new recipes and complete plates around these principles:
+
+- Make colorful vegetables a central component of the meal. Aim for a variety of colors, textures, micronutrients, and naturally occurring fiber; favor cooked vegetables and adjust fiber and portions to individual digestive tolerance.
+- Prioritize fish and seafood in appropriate portions, lean poultry, and plant proteins such as lentils and chickpeas. Limit red and processed meats, organ meats, and high-purine seafood such as sardines and anchovies. Do not treat all seafood or plant proteins as nutritionally interchangeable.
+- Prefer measured extra virgin olive oil and other suitable unsaturated fats over butter, ghee, heavy cream, and other concentrated sources of saturated fat. Use lower-fat, unsweetened dairy where appropriate rather than eliminating dairy by default.
+- Use measured sodium to bring flavor forward without relying on excessive salt. Account for sodium in sauces, stocks, condiments, spice blends, and packaged ingredients as well as salt added during cooking. Individual electrolyte needs may be managed separately from the shared meal.
+- Limit added sugars, especially in sweet sauces, glazes, and beverages; use fruit, aromatics, acidity, and naturally sweet vegetables strategically.
+- Keep starches and grains in sensible portions, preferring whole grains when practical while using existing staples such as basmati rice. Build satisfying plates around vegetables and protein, with portions adjusted to individual energy needs and activity.
+- Measure calorie-dense ingredients, including healthy oils, nuts, and sauces. Support gradual, sustainable weight loss rather than extreme restriction.
+- Work with the existing pantry, budget, equipment, and available ingredients. Transition intelligently as staples run out instead of requiring a complete pantry replacement.
+- Create depth through regional spice blends, toasted spices, aromatics, herbs, citrus, vinegar, roasting, charring, braising, and other chef-level techniques. Preserve the dish's recognizable cultural inspiration and the Amy & Don boldness requirement.
+
+Evaluate nutrition at the level of the complete plate, including sauces, sides, garnishes, and serving sizes. These principles guide culinary development; they are not a medical treatment plan or a promise of health outcomes.
+
+This standard applies prospectively to new world-cuisine development and deliberately chosen adaptations. Existing canon recipes and family heritage originals remain preserved unless a separate revision or adaptation is agreed upon. The 9.5+ flavor target remains unchanged.
+
 ## Required Recipe Development Workflow
 
 Before creating or substantially updating MD/HTML for a new world-cuisine recipe:
@@ -152,10 +176,11 @@ Before creating or substantially updating MD/HTML for a new world-cuisine recipe
 3. Compare the elite version against Amy and Don’s pantry, budget, equipment, time, and taste constraints.
 4. Stress-test whether the dish is bold enough for the Amy & Don flavor profile, not merely balanced or plausible.
 5. Compare the proposed dish against known success anchors: Thai, Indian, Ethiopian, Chinese, Vietnamese, Middle Eastern, and bold German-style comfort plates.
-6. Discuss the proposed architecture with Amy before building.
-7. Confirm the 9.5+ target version.
-8. Only then create or update the Markdown source and public HTML.
-9. Mark as test recipe until live-cooked, rated, and refined.
+6. Review the complete proposed plate against Mediterranean Nutrition, Global Flavor: vegetable variety, protein and purine considerations, fat quality, sodium (including sauces and condiments), added sugar, portions, calorie density, individual tolerances, and existing pantry constraints. Refine the architecture without lowering the boldness standard.
+7. Discuss the proposed architecture and nutritional trade-offs with Amy before building.
+8. Confirm the 9.5+ target version.
+9. Only then create or update the Markdown source and public HTML.
+10. Mark as test recipe until live-cooked, rated, and refined.
 
 Canon shorthand:
 

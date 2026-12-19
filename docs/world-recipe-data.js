@@ -894,4 +894,53 @@ window.FLAVORWEAVER_WORLD_RECIPES = [
       "html page"
     ]
   },
+  {
+    "title": "Folly Beach Smoky Lowcountry Red Rice",
+    "path": "recipes/southern/folly-beach-smoky-lowcountry-red-rice.html",
+    "collection": "House Recipes",
+    "culture": "Southern Inspired",
+    "category": "Side Dish",
+    "status": "Flavorweaver Test Recipe",
+    "ingredients": [
+      "fully cooked hickory-smoked sausage",
+      "thick-cut smoked bacon",
+      "red onion",
+      "shallot",
+      "green bell pepper",
+      "red bell pepper",
+      "garlic",
+      "tomato paste",
+      "crushed tomatoes",
+      "smoked paprika",
+      "garlic powder",
+      "onion powder",
+      "black pepper",
+      "worcestershire sauce",
+      "sugar",
+      "cayenne",
+      "kosher salt",
+      "long-grain white rice",
+      "low-sodium chicken stock",
+      "purple onion",
+      "long grain rice",
+      "chicken stock",
+      "olive oil"
+    ],
+    "tags": [
+      "Southern Inspired",
+      "Lowcountry",
+      "Gullah Geechee-inspired",
+      "Charleston red rice",
+      "Folly Beach",
+      "smoked sausage",
+      "bacon",
+      "red onion",
+      "shallot",
+      "bell pepper",
+      "tomato paste",
+      "oven baked rice",
+      "side dish",
+      "Flavorweaver Test Recipe"
+    ]
+  }
 ];

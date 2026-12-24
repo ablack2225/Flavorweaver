@@ -942,5 +942,36 @@ window.FLAVORWEAVER_WORLD_RECIPES = [
       "side dish",
       "Flavorweaver Test Recipe"
     ]
+  },
+  {
+    "title": "Chinese Five-Spice Raspberry Sauce",
+    "path": "recipes/chinese/chinese-five-spice-raspberry-sauce.html",
+    "category": "Condiment",
+    "status": "Flavorweaver Successful Live Test",
+    "ingredients": [
+      "raspberries",
+      "apple juice",
+      "honey",
+      "dark brown sugar",
+      "ginger",
+      "garlic",
+      "Chinese five-spice",
+      "star anise",
+      "gluten-free oyster sauce",
+      "rice vinegar"
+    ],
+    "tags": [
+      "Chinese Inspired",
+      "raspberry sauce",
+      "fruit sauce",
+      "dipping sauce",
+      "glaze",
+      "condiment",
+      "dairy-free",
+      "gluten-free with verified ingredients",
+      "successful live test"
+    ],
+    "collection": "House Recipes",
+    "culture": "Chinese Inspired"
   }
 ];

@@ -993,5 +993,46 @@
     ],
     "sourcePath": "recipes/chinese/condiments/chinese-five-spice-raspberry-sauce.md",
     "cuisine": "Chinese Inspired"
+  },
+  {
+    "title": "Ethiopian Berbere BBQ Egg & Quinoa Bowl",
+    "path": "recipes/ethiopian/ethiopian-berbere-bbq-egg-and-quinoa-bowl.html",
+    "category": "Featured Meal",
+    "status": "Flavorweaver Successful Live Test",
+    "ingredients": [
+      "eggs",
+      "quinoa",
+      "chicken broth",
+      "bay leaf",
+      "Napa cabbage",
+      "Asian pickled garden vegetables",
+      "zucchini",
+      "yellow squash",
+      "carrot",
+      "green onion",
+      "berbere",
+      "Whiskey Bent Drunken Pineapple BBQ sauce",
+      "Whiskey Bent Whiskey Inferno BBQ sauce",
+      "sriracha",
+      "mayonnaise",
+      "lime",
+      "almond milk"
+    ],
+    "tags": [
+      "Ethiopian Inspired",
+      "Asian fusion",
+      "egg bowl",
+      "quinoa bowl",
+      "berbere",
+      "Napa cabbage",
+      "BBQ",
+      "sriracha",
+      "dairy-free with verified ingredients",
+      "gluten-free with verified ingredients",
+      "office lunch",
+      "successful live test"
+    ],
+    "sourcePath": "recipes/ethiopian/featured-meals/ethiopian-berbere-bbq-egg-and-quinoa-bowl.md",
+    "cuisine": "Ethiopian Inspired"
   }
 ]

@@ -10,7 +10,7 @@ total_time: 80–90m including rest
 servings: 4 to 6 side servings
 yield: One skillet of red rice
 measurement_status: documented
-rating_note: First live test pending; 9.5+ target
+rating_note: V1 tested January 1, 2027; V2 test pending; 9.5+ target
 repeat_worthy: pending
 hall_of_fame_candidate: false
 hall_of_fame: false
@@ -39,7 +39,7 @@ pairs_well_with:
   - baked or stuffed flounder
   - braised collard greens
   - lemon-garlic green beans
-last_updated: 2026-12-19
+last_updated: 2027-01-01
 ---
 
 <!-- recipe-card:start -->
@@ -56,14 +56,14 @@ last_updated: 2026-12-19
 
 | Prep Time | Cook Time | Rest | Rating Note |
 |---|---|---|---|
-| 15 min | 55–65 min | 10 min | Pending first test |
+| 15 min | 55–65 min | 10 min | V1 tested; V2 pending |
 
 ## Kitchen Execution Summary
 
 | Execution Point | Notes |
 |---|---|
 | Best cooked | Fresh, with a covered 10-minute rest. |
-| Must be prepped before heat | Dice meats and vegetables, mince garlic, measure spices, briefly rinse and drain rice. |
+| Must be prepped before heat | Dice meats and vegetables, mince garlic, measure spices, measure rice without rinsing. |
 | Can hold warm? | Keep covered briefly, about 10–15 minutes; serve promptly. |
 | Critical timing | Start with a simmering base; bake tightly covered at 350°F for 35–45 minutes. |
 | Main risk | Dry or crunchy grains under a loose lid; excess liquid or stirring makes rice mushy. |
@@ -72,14 +72,14 @@ last_updated: 2026-12-19
 ## Advance Prep
 
 - Finely dice the meats and peppers, onion and shallot, and mince the garlic.
-- Measure the stock, tomato paste and spices; drain the briefly rinsed rice just before cooking.
+- Measure the stock, tomato paste, spices and rice; leave rice unrinsed.
 - Use a 10- to 12-inch oven-safe skillet with a tight lid or heavy foil, or a 3- to 4-quart Dutch oven. (If using the electric skillet for the stovetop phase, transfer to a prewarmed oven-safe vessel before baking.)
 
 ## Service Countdown
 
 | Time | Task |
 |---|---|
-| 85 minutes before service | Preheat oven to 350°F; dice, mince, stage and rinse. |
+| 85 minutes before service | Preheat oven to 350°F; dice, mince, and stage ingredients. |
 | 70 minutes before service | Render bacon, brown sausage, sauté vegetables and garlic. |
 | 55 minutes before service | Cook tomato paste and seasonings, coat rice, add stock and bring to a simmer. |
 | 45–55 minutes before service | Begin tightly covered bake; check at 35 minutes, extend if needed. |
@@ -92,7 +92,7 @@ last_updated: 2026-12-19
 | Smoky Base | 8 oz Fully cooked hickory-smoked sausage; 2 slices Thick-cut smoked bacon; up to 1 tsp olive oil if needed |
 | Aromatics | ½ large Red onion; 1 large Shallot; ½ large Green bell pepper; ½ large Red bell pepper; 3 cloves Garlic |
 | Tomato & Seasoning Base | 4 oz Tomato paste; ½ cup Crushed tomatoes; ½ tsp Smoked paprika; ½ tsp Garlic powder; ½ tsp Onion powder; ½ tsp Black pepper; 1 tsp Worcestershire sauce; 1 tsp Sugar; ⅛ tsp Cayenne; Up to ¼ tsp initially Kosher salt |
-| Rice & Stock | 1½ cups Long-grain white rice; 2 cups Low-sodium chicken stock |
+| Rice & Stock | 1 cup Long-grain white rice; 2 cups Low-sodium chicken stock |
 
 ## Measured Ingredients by Component
 
@@ -133,7 +133,7 @@ last_updated: 2026-12-19
 
 | Amount | Ingredient | Prep / Notes |
 |---|---|---|
-| 1½ cups | Long-grain white rice | Regular, not parboiled; briefly rinse and drain |
+| 1 cup | Long-grain white rice | Regular, not parboiled; do not rinse |
 | 2 cups | Low-sodium chicken stock | Plus up to ¼ cup hot stock for rescue, only if needed |
 
 ## Stage-Based Prep Bowls
@@ -156,7 +156,7 @@ last_updated: 2026-12-19
 
 ### Bowl 5 — Rice
 
-- 1½ cups regular long-grain white rice, quickly rinsed and well drained.
+- 1 cup regular long-grain white rice, unrinsed.
 
 ### Pitcher — Stock and finish
 
@@ -164,7 +164,7 @@ last_updated: 2026-12-19
 
 ## Do Not Forget
 
-- Use regular long-grain white rice, not converted or instant rice; a single quick rinse preserves a little surface starch.
+- Use regular long-grain white rice, not converted or instant rice; do not rinse, to retain surface starch.
 - Brown the sausage before the vegetables; keep only 1 Tbsp rendered fat and do not scorch the tomato paste.
 - Start the covered oven bake while the rice mixture is simmering, and leave it covered until the initial 35-minute check.
 - Taste the liquid before adding salt or optional sugar. Sausage, bacon and Worcestershire already bring seasoning.
@@ -172,7 +172,7 @@ last_updated: 2026-12-19
 
 ## Full Cooking Timeline and Instructions
 
-1. **Set up.** Preheat oven to 350°F. Use a 10- to 12-inch oven-safe skillet with a tight lid (or heavy foil), or a 3- to 4-quart Dutch oven. Dice 8 oz smoked sausage, chop 2 bacon slices; finely dice the ½ red onion, 1 shallot and both pepper halves. Mince 3 garlic cloves. Measure the seasonings and stock. Quickly rinse 1½ cups rice once and drain thoroughly.
+1. **Set up.** Preheat oven to 350°F. Use a 10- to 12-inch oven-safe skillet with a tight lid (or heavy foil), or a 3- to 4-quart Dutch oven. Dice 8 oz smoked sausage, chop 2 bacon slices; finely dice the ½ red onion, 1 shallot and both pepper halves. Mince 3 garlic cloves. Measure the seasonings and stock. Measure 1 cup rice; do not rinse.
 
 2. **Render and brown.** Over medium heat, render the chopped bacon for 3–5 minutes until it begins to crisp. Add 8 oz sausage and brown 5–7 minutes, stirring occasionally. Transfer bacon and sausage to a bowl. Retain 1 Tbsp rendered fat, discarding the excess; if the pan is dry, supplement with up to 1 tsp olive oil to reach 1 Tbsp total.
 
@@ -180,7 +180,7 @@ last_updated: 2026-12-19
 
 4. **Cook the tomato base.** Stir in 4 oz tomato paste; cook about 3 minutes over medium to medium-low heat, stirring frequently, until brick red and fragrant. Add ½ cup crushed tomatoes, ½ tsp each smoked paprika, garlic powder, onion powder and black pepper, 1 tsp Worcestershire and optional ⅛ tsp cayenne. Stir 2 minutes.
 
-5. **Coat the rice and bring to a simmer.** Fold in 1½ cups drained rice and stir 2 minutes to saturate the grains. Return the bacon and sausage. Add 2 cups low-sodium chicken stock, scrape up any stuck tomato, and bring just to a gentle simmer. Taste the liquid; if sharp, add up to 1 tsp sugar. If needed, add up to ¼ tsp kosher salt to start. The liquid should taste boldly tomato-rich and savory.
+5. **Coat the rice and bring to a simmer.** Fold in 1 cup unrinsed rice and stir 2 minutes to saturate the grains. Return the bacon and sausage. Add 2 cups low-sodium chicken stock, scrape up any stuck tomato, and bring just to a gentle simmer. Taste the liquid; if sharp, add up to 1 tsp sugar. If needed, add up to ¼ tsp kosher salt to start. The liquid should taste boldly tomato-rich and savory.
 
 6. **Bake covered.** Cover tightly and transfer straight to the 350°F oven. Bake 35 minutes without opening. Check a few grains from the center. If firm and dry, drizzle in 2–4 Tbsp hot stock, cover and bake 5–10 minutes longer; if firm with liquid still present, cover and continue without extra stock. If tender, stop baking. Avoid stirring during the bake.
 
@@ -215,13 +215,13 @@ Smoke, concentrated tomato, tender red onion and peppers, seasoned sausage in ev
 ## Chef's Notes
 
 - The tomato paste needs real pan time before the stock goes in. Deep brick-red paste is the first flavor milestone.
-- Moist and slightly sticky is deliberate: use ordinary long-grain rice and a quick rinse, not parboiled rice or vigorous fluffing.
+- Moist and slightly sticky is deliberate: use ordinary unrinsed long-grain rice, not parboiled rice or vigorous fluffing.
 - For an everyday plate, serve a modest scoop beside fish or lean poultry and a generous vegetable side. Salt only after the smoky meats and stock have seasoned the rice.
 - If not serving immediately, refrigerate leftovers promptly in a shallow container; reheat with a splash of stock.
 
 ## Final Verdict
 
-**Worth making again?** To be determined after Amy and Don cook and taste V1.
+**Worth making again?** Amy said V1 was good but would benefit from bolder flavor; texture was drier than the restaurant's and not sticky. V2 is pending.
 
 **Flavorweaver Decision:**
 
@@ -244,7 +244,7 @@ Smoke, concentrated tomato, tender red onion and peppers, seasoned sausage in ev
 | Sweetness | Softened vegetables and tomatoes; up to 1 tsp sugar only for a sharp batch. |
 | Salt | Seasoned sausage, bacon, Worcestershire and low-sodium stock; add salt only as needed. |
 | Savory / Umami | Meat fond, caramelized tomato paste, garlic and restrained Worcestershire. |
-| Texture | Quick-rinsed regular long-grain rice, covered bake, rest, gentle folding. |
+| Texture | Unrinsed regular long-grain rice, covered bake, rest, gentle folding. |
 | Moisture | 2 cups stock plus ½ cup crushed tomatoes; extra hot stock only if needed. |
 | Aroma | Hickory smoke, shallot, capsicum and cooked tomato. |
 
@@ -270,7 +270,7 @@ Mediterranean Nutrition, Global Flavor: this is a side developed for Don, not a 
 - [Red Rice, Emily Meggett (via The Washington Post)](https://www.washingtonpost.com/recipes/red-rice/) — Gullah Geechee Lowcountry cultural context and smoky tomato-rice tradition.
 - [Folly Beach Crab Shack menu](https://order.toasttab.com/online/folly-beach-crab-shack) — confirms red rice as a menu item; no published exact recipe or verified copycat was located.
 
-V1's bacon, Worcestershire, garlic, red bell pepper, and smoked paprika are proposed flavor architecture; the specific restaurant ingredients were not verified. Shallot was Amy's tentative identification. Traditional fluffy methods were intentionally adjusted for her moist/sticky target, using regular long-grain rice and a brief rinse. Measurements and cook times are first-test estimates, not established test results.
+V1's bacon, Worcestershire, garlic, red bell pepper, and smoked paprika are proposed flavor architecture; the specific restaurant ingredients were not verified. Shallot was Amy's tentative identification. V1 used regular long-grain rice and a brief rinse. Following the first test, V2 uses less rice and no rinse to pursue a more concentrated, moist and slightly sticky result. V2 measurements and timing remain untested.
 
 </details>
 
@@ -284,13 +284,13 @@ Plan about 80–90 minutes including prep, stovetop steps, bake and rest. Timing
 <details>
 <summary>Testing Notes</summary>
 
-**First test date:** Pending
+**First test date:** January 1, 2027 — New Year's Day. Amy reported good flavor, but wanted a higher flavor-to-rice ratio; the rice was drier than the restaurant version and not sticky.
 
-**Score:** Pending (9.5+ target).
+**Score:** No numerical score given (9.5+ target); V2 retest pending.
 
 **What to evaluate:** smoke saturation, depth of tomato, balance of sweetness and salt, sausage presence, degree of stickiness and moisture at service, comparison against Amy's restaurant memory.
 
-**What to adjust:** record actual rice brand, oven vessel, bake time, any extra stock, and Amy and Don's verdict. Measure changes, then retest before canon lock.
+**V2 controlled change:** Reduce dry rice from 1½ cups to 1 cup and omit rinsing. Keep the full 2 cups stock and every other ingredient quantity and cooking step unchanged. Evaluate flavor intensity and moisture/stickiness before further modifications; watch for excessive softness. No V2 result or Don's score has been reported.
 
 </details>
 
@@ -307,5 +307,6 @@ Keep the source/profile separate from restaurant attribution. Do not claim the r
 | Date | Change |
 |---|---|
 | 2026-12-19 | Created V1 test recipe and public-facing premium recipe card from Amy's sensory description and regional cooking-method research. |
+| 2027-01-01 | V1 tasted good but was drier and not sticky; for V2, reduced rice from 1½ cups to 1 cup and removed rinsing. Stock, other ingredients and timing unchanged; awaiting retest. |
 
 </details>
